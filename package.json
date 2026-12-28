@@ -115,7 +115,7 @@
     "jest": "30.5.2",
     "jest-environment-jsdom": "30.5.2",
     "jest-environment-node": "30.5.2",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "release-it": "21.3.0",
     "rimraf": "6.1.5",
     "rollup": "4.70.0",
